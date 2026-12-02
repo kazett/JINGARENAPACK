@@ -1,0 +1,48 @@
+name: Build Pack
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build resource pack
+        run: bash build-pack.sh
+
+      - name: Release notes (URL + SHA1)
+        run: |
+          SHA=$(sha1sum JINGARENA-Pack.zip | cut -d' ' -f1)
+          URL="https://github.com/${{ github.repository }}/releases/download/latest-build/JINGARENA-Pack.zip"
+          {
+            echo "## JINGARENA Pack"
+            echo ""
+            echo "Copy ke config.yml plugin:"
+            echo '```yaml'
+            echo "resource-pack:"
+            echo "  url: \"${URL}\""
+            echo "  sha1: \"${SHA}\""
+            echo "  required: true"
+            echo "  prompt: \"Resource pack JINGARENA\""
+            echo '```'
+          } > release-notes.txt
+          cat release-notes.txt >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JINGARENA-Pack
+          path: JINGARENA-Pack.zip
+
+      - name: Publish release (pack)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest-build
+          name: Latest build
+          body_path: release-notes.txt
+          files: JINGARENA-Pack.zip
