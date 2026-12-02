@@ -1,0 +1,122 @@
+{
+  "providers": [
+    {
+      "type": "reference",
+      "id": "minecraft:default"
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\uf800": -1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_pof_0.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue100"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_pof_1.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_pof_2.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue102"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_ds_0.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue103"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_ds_1.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue104"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_ds_2.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue105"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_mace_0.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue106"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_mace_1.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue107"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_mace_2.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue108"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_br_0.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue109"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_br_1.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue10a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "jingarena:font/panel_banner_br_2.png",
+      "ascent": 19,
+      "height": 32,
+      "chars": [
+        "\ue10b"
+      ]
+    }
+  ]
+}
